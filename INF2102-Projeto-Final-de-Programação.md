@@ -1,3 +1,9 @@
+Para instalar as dependências:
+
+1. Abra o terminal na pasta TechDebt
+2. execute: npm-install
+
+
 Para executar o projeto:
 
 1. Abra o terminal na pasta TechDebt
