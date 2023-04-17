@@ -1,7 +1,7 @@
 # Para instalar as dependências:
 1. É preciso ter o Node.js instalado (https://nodejs.org/en/download)
 2. Abra o terminal na pasta TechDebt
-3. Execute: npm-install
+3. Execute: npm-install (deve instalar automaticamente o Angular Material e a última versão do Angular)
 
 # Para executar o projeto:
 1. Abra o terminal na pasta TechDebt
