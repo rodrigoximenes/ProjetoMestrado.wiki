@@ -1,10 +1,10 @@
 # Para instalar as dependências:
-É preciso ter o Node.js instalado (https://nodejs.org/en/download)
-Abra o terminal na pasta TechDebt
-execute: npm-install
+1. É preciso ter o Node.js instalado (https://nodejs.org/en/download)
+2. Abra o terminal na pasta TechDebt
+3. Execute: npm-install
 
 # Para executar o projeto:
-Abra o terminal na pasta TechDebt
-Digite: ng serve -o
-Abra outro terminal na mesma pasta
-Digite: json-server --watch db.json
+1. Abra o terminal na pasta TechDebt
+2. Digite: ng serve -o
+3. Abra outro terminal na mesma pasta
+4. Digite: json-server --watch db.json
